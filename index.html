@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ying Hair Salon 髪緣地 — Hair Salon, Hurstville</title>
+<meta name="description" content="Ying Hair Salon 髪緣地 — haircuts, colour and perms in Hurstville, Sydney. Cantonese & Mandarin spoken. Call 0410 338 681 to book.">
+<style>
+  :root{
+    --navy:#1e3a5f;--navy-deep:#152a46;--navy-soft:#33567f;
+    --ivory:#faf8f4;--cream:#f3eee5;--gold:#c2a164;
+    --ink:#2b2b2e;--muted:#6f6f76;--line:#e5ded0;--radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:baseline;gap:8px}
+  .brand .en{font-family:Georgia,serif;font-size:19px;letter-spacing:.14em;color:var(--navy);font-weight:600}
+  .brand .zh{font-size:15px;color:var(--gold);letter-spacing:.3em}
+  .nav-links{display:none;gap:26px;font-size:14px;color:var(--muted)}
+  .nav-links a:hover{color:var(--navy)}
+  .btn{display:inline-block;padding:10px 22px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.04em;transition:.2s}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-deep)}
+  .btn-outline{border:1px solid var(--navy);color:var(--navy);background:transparent}
+  .btn-outline:hover{background:var(--navy);color:#fff}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-sm{padding:8px 18px;font-size:13px}
+  @media(min-width:760px){.nav-links{display:flex}}
+  .hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-soft) 100%);color:#fff;text-align:center;padding:84px 20px 76px}
+  .hero .zh-mark{font-size:15px;letter-spacing:.55em;color:var(--gold);margin-bottom:14px}
+  .hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,7vw,54px);letter-spacing:.1em;line-height:1.15}
+  .hero .tagline{margin-top:18px;font-size:clamp(15px,2.6vw,18px);color:#dbe4f0}
+  .hero .tagline .zh{display:block;margin-top:4px;font-size:.92em;color:#b9c9dd;letter-spacing:.12em}
+  .rating{display:inline-flex;align-items:center;gap:8px;margin-top:26px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:999px;font-size:14px}
+  .rating .stars{color:var(--gold);letter-spacing:2px}
+  .hero-cta{margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .hero .btn-outline{border-color:#fff;color:#fff}
+  .hero .btn-outline:hover{background:#fff;color:var(--navy)}
+  section{padding:64px 0}
+  .sec-head{text-align:center;margin-bottom:38px}
+  .sec-head .kicker{font-size:12px;letter-spacing:.35em;color:var(--gold);text-transform:uppercase}
+  .sec-head h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(24px,4.5vw,32px);color:var(--navy);margin-top:8px}
+  .sec-head h2 .zh{font-size:.62em;color:var(--muted);letter-spacing:.2em;margin-left:8px}
+  .services{background:#fff}
+  .cards{display:grid;gap:16px}
+  @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center}
+  .card .icon{font-size:30px;margin-bottom:12px}
+  .card h3{font-family:Georgia,serif;font-weight:600;font-size:19px;color:var(--navy)}
+  .card h3 .zh{display:block;font-size:14px;color:var(--gold);letter-spacing:.25em;margin-top:3px}
+  .card p{font-size:14px;color:var(--muted);margin-top:10px}
+  .card .price-note{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:var(--navy-soft);font-weight:600}
+  .services .foot-note{text-align:center;margin-top:26px;font-size:13.5px;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .tile{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#fff;text-align:center;padding:16px}
+  .tile .t-en{font-family:Georgia,serif;font-size:16px;letter-spacing:.08em}
+  .tile .t-zh{font-size:13px;letter-spacing:.3em;opacity:.85}
+  .g1{background:linear-gradient(150deg,#274b73,#152a46)}
+  .g2{background:linear-gradient(150deg,#7d94b5,#46648a)}
+  .g3{background:linear-gradient(150deg,#c2a164,#9a7d49)}
+  .g4{background:linear-gradient(150deg,#4a6a94,#274b73)}
+  .g5{background:linear-gradient(150deg,#8fa5c0,#5b779e)}
+  .g6{background:linear-gradient(150deg,#33567f,#1e3a5f)}
+  .gallery .foot-note{text-align:center;margin-top:24px;font-size:14px;color:var(--muted)}
+  .visit{background:var(--cream)}
+  .visit-grid{display:grid;gap:28px}
+  @media(min-width:820px){.visit-grid{grid-template-columns:1fr 1.2fr;align-items:stretch}}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .info-card h3{font-family:Georgia,serif;color:var(--navy);font-size:19px;margin-bottom:16px}
+  .info-row{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #f0ebdf;font-size:15px}
+  .info-row:last-child{border-bottom:none}
+  .info-row .k{flex:0 0 86px;color:var(--muted);font-size:13.5px;padding-top:2px}
+  .hours-row{display:flex;justify-content:space-between;font-size:15px;padding:7px 0}
+  .hours-row .open{color:var(--navy-soft);font-weight:600}
+  .map-box{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:280px;background:#e9e4d8}
+  .map-box iframe{width:100%;height:100%;min-height:280px;border:0;display:block}
+  .map-link{display:inline-block;margin-top:12px;font-size:14px;color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold)}
+  .book{background:linear-gradient(160deg,var(--navy-deep),var(--navy));color:#fff;text-align:center}
+  .book h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(24px,4.5vw,32px)}
+  .book h2 .zh{display:block;font-size:.6em;color:var(--gold);letter-spacing:.3em;margin-top:8px}
+  .book p{color:#cfdcec;margin-top:12px;font-size:15px}
+  .book .hero-cta{margin-top:28px}
+  footer{background:var(--navy-deep);color:#aebdd2;text-align:center;padding:34px 20px 96px;font-size:13.5px}
+  footer .f-brand{font-family:Georgia,serif;color:#fff;letter-spacing:.14em;font-size:16px}
+  footer .f-brand .zh{color:var(--gold);letter-spacing:.3em;font-size:14px;margin-left:8px}
+  footer p{margin-top:8px}
+  footer .demo-note{margin-top:18px;font-size:11.5px;color:#7186a3;letter-spacing:.08em}
+  .bookbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .bookbar a{flex:1;text-align:center}
+  @media(min-width:760px){.bookbar{display:none}footer{padding-bottom:34px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="en">YING HAIR SALON</span><span class="zh">髪緣地</span></a>
+    <nav class="nav-links">
+      <a href="#services">Services 服务</a>
+      <a href="#gallery">Styles 发型</a>
+      <a href="#visit">Visit 到店</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="tel:+61410338681">Book Now 预约</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="zh-mark">髪 緣 地</div>
+  <h1>YING HAIR SALON</h1>
+  <p class="tagline">
+    Friendly neighbourhood hairdressing on Forest Road, Hurstville.
+    <span class="zh">剪发 · 染发 · 烫发 — 粤语 / 普通话服务</span>
+  </p>
+  <div class="rating">
+    <span class="stars">★★★★☆</span>
+    <span><strong>3.8</strong> · 34 Google reviews</span>
+  </div>
+  <div class="hero-cta">
+    <a class="btn btn-gold" href="tel:+61410338681">📞 Call to Book 电话预约</a>
+    <a class="btn btn-outline" href="#visit">Find Us 到店指南</a>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Our Services</div>
+      <h2>Services<span class="zh">服务项目</span></h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">✂️</div>
+        <h3>Haircut<span class="zh">剪发</span></h3>
+        <p>Everyday cuts for the whole family — tell us what you like, in Cantonese, Mandarin or English.</p>
+        <div class="price-note">Prices in store · 价格到店咨询</div>
+      </div>
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Colour<span class="zh">染发</span></h3>
+        <p>Full colour, root touch-ups and grey coverage in natural, lasting shades.</p>
+        <div class="price-note">Prices in store · 价格到店咨询</div>
+      </div>
+      <div class="card">
+        <div class="icon">💈</div>
+        <h3>Perm &amp; Styling<span class="zh">烫发 · 造型</span></h3>
+        <p>Perms and styling for volume and waves that are easy to look after at home.</p>
+        <div class="price-note">Prices in store · 价格到店咨询</div>
+      </div>
+    </div>
+    <p class="foot-note">Cantonese &amp; Mandarin spoken — feel at home. 本店提供粤语、普通话服务，沟通无障碍。<br>Full price list available in store — call us for a quote. 完整价目请到店咨询，或电话询价。</p>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Styles</div>
+      <h2>Gallery<span class="zh">发型展示</span></h2>
+    </div>
+    <div class="grid">
+      <div class="tile g1"><span class="t-en">Women's Cut</span><span class="t-zh">女士剪发</span></div>
+      <div class="tile g2"><span class="t-en">Men's Cut</span><span class="t-zh">男士剪发</span></div>
+      <div class="tile g3"><span class="t-en">Colour</span><span class="t-zh">染发</span></div>
+      <div class="tile g4"><span class="t-en">Perm Waves</span><span class="t-zh">烫发</span></div>
+      <div class="tile g5"><span class="t-en">Kids' Cut</span><span class="t-zh">儿童剪发</span></div>
+      <div class="tile g6"><span class="t-en">Styling</span><span class="t-zh">造型</span></div>
+    </div>
+    <p class="foot-note">See our latest styles in store — walk-ins welcome.<br>最新发型作品请到店查看，欢迎直接到店咨询。</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Find Us</div>
+      <h2>Visit Us<span class="zh">到店指南</span></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="info-card">
+        <h3>Opening Hours 营业时间</h3>
+        <div class="hours-row"><span>Call to confirm · 营业时间请电话确认</span><span class="open">0410 338 681</span></div>
+        <h3 style="margin-top:24px">Contact 联系方式</h3>
+        <div class="info-row"><span class="k">Address 地址</span><span>125 Forest Rd,<br>Hurstville NSW 2220</span></div>
+        <div class="info-row"><span class="k">Phone 电话</span><span><a href="tel:+61410338681" style="color:var(--navy);font-weight:600">0410 338 681</a></span></div>
+        <div class="info-row"><span class="k">Languages 语言</span><span>Cantonese · Mandarin · English<br>粤语 · 普通话 · 英语</span></div>
+      </div>
+      <div>
+        <div class="map-box">
+          <iframe title="Map — Ying Hair Salon, Hurstville" loading="lazy"
+            src="https://www.google.com/maps?q=125%20Forest%20Rd%2C%20Hurstville%20NSW%202220&output=embed"></iframe>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ying+Hair+Salon+125+Forest+Rd+Hurstville+NSW+2220" target="_blank" rel="noopener">Open in Google Maps 打开谷歌地图 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="book">
+  <div class="wrap">
+    <h2>Ready for a new look?<span class="zh">预约你的新发型</span></h2>
+    <p>Walk-ins welcome — booking ahead is recommended. 欢迎到店，提前预约更省时。</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="tel:+61410338681">📞 0410 338 681</a>
+      <a class="btn btn-outline" href="#visit">Find Us 到店指南</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">YING HAIR SALON<span class="zh">髪緣地</span></div>
+  <p>125 Forest Rd, Hurstville NSW 2220 · 0410 338 681</p>
+  <p class="demo-note">Demo preview</p>
+</footer>
+
+<div class="bookbar">
+  <a class="btn btn-primary" href="tel:+61410338681">📞 Call 电话</a>
+  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Ying+Hair+Salon+125+Forest+Rd+Hurstville+NSW+2220" target="_blank" rel="noopener">🗺️ Maps 导航</a>
+</div>
+
+</body>
+</html>
